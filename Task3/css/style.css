@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Mono", monospace;
+
+}
+:root{
+    --wb :#3563E9;
+    --wbb :#54A6FF;
+    --wg:#596780;
+}
+a{
+    text-decoration: none;
+}
+.text-right{
+    text-align: right;
+}
+.d-flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+.container{
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.w-25{
+    width: 25%;
+}
+.w-50{
+    width: 50%;
+}
+.justify-between{
+    justify-content: space-between;
+}
+.text-muted , input::placeholder{
+    color: var(--wg);
+    font-size:0.8rem;
+}
+.text-dark{
+    font-size: 1.2rem;
+}
+.text-light{
+    color:#E0E9F4;
+    font-size: 1rem;     
+
+}
+.img-fluid{
+    max-width: 10%;
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+}
+.fit{
+    width: fit-content;
+}
+.border{
+    border: 0.8px solid #C3D4E966;
+    border-radius:20rem ;
+    justify-self:center;
+    aspect-ratio: 1/1;
+    border-width: 44%;
+    
+    
+}
+.py-1{
+    padding-top: 1%;
+    padding-bottom: 1%;
+}
+.px-3{
+    padding-left: 5%;
+    padding-right: 5%;
+}
+.align-items{
+    align-items: center;
+}
+.search{ 
+    border : 0.8px solid #C3D4E966; 
+    border-radius: 40px;
+    width: 40%; 
+}
+.search i{ width: 5%;}
+.search input{
+    width:75%;
+    border: none;
+}
+.search *{
+    display: block;
+}
+input:focus{
+    border: none;
+    outline: none;
+}
+input::placeholder , footer p{
+    color: var(--wg);
+}
+.text-center{
+    text-align: center;
+}
+.lh-sm{
+    line-height: 1;
+}
+.lh-lg{
+    line-height: 1.5;
+}
+h2{
+    color:var(--wb);
+    font-size: 2rem;
+}
+section{
+    background-color: #F6F7F9;
+}
+#car-Rental-1{
+    background-color: var(--wbb);
+}
+.card-title{
+    font-size: 32px;
+    font-weight: 600;
+    color: white;
+}
+.nav-icon{
+    color: var(--wg);
+}
+.card-p{
+    font-size:medium;  
+    color: white;
+}
+.btn{
+    border-radius: 0.2rem;
+    padding:2% 3%;
+
+}
+.btn-blue{
+    color: white;
+    background-color: var(--wb);
+    border: none;
+
+}
+.btn-baby-blue{
+    color: white;
+    background-color: var(--wbb);
+    border: none;
+
+}
+.p-2{
+    padding: 2%;
+}
+.img-car{
+    max-width: 50%;
+    margin-left: 30%;
+    margin-top: 3%;
+
+}
+#car-Rental-2{
+    background-color: var(--wb);
+}
+.color-white{
+    color: white;
+}
+.div-data{
+    background-color: white;
+    width: 43%;
+    border-radius: 1rem;
+    
+}
+.ml-f{
+    margin-left: 5%;
+}
+.b-w-40{
+    width: 49%;
+    border-radius: 1rem;
+}
+.line{
+    border-right: 1px solid #E0E9F4;
+    padding-right: 5%;
+}
+.justify-evenly{
+    justify-content: space-evenly;
+}
+#up-down-btn{
+    padding: 90%;
+    border-radius: 1rem;
+}
+.w-100{
+    width: 100%;
+}
+.my-4{
+    margin-top: 4%;
+}
+.color-black{
+    color: #000;
+}
+.like-icon{
+    color: red;
+}
+.card-car{
+    background-color: white;
+    width: 24%;
+    border-radius: 1rem;
+}
+/*
+.img-shadow{
+    box-shadow: red 0px 0px 15px;
+    
+} */
+.btn-Rentl-now{
+    padding: 5% 13%;
+    border-radius: 0.2rem;
+}
+.my-10{
+    margin-top: 10%;
+}
+.select-p{
+    font-size: 0.7rem;
+    color: #E0E9F4;
+}
+.show{
+    margin-left: 46%;
+    border-radius: 0.2rem;
+    padding:1%;
+}
+.py-5{
+    padding-bottom: 5%;
+
+}
+.w-72{
+    width: 72%;
+    font-size: smaller;
+
+}
+.w-28{
+    width: 28%;
+    font-size: smaller;
+}
+hr{
+    height: 0.5px;
+    background-color:#F6F7F9;
+    border: none;
+}
+.my-3{
+    margin-top:3% ;
+}
